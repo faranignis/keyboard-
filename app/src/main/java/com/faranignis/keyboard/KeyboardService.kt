@@ -208,7 +208,7 @@ class KeyboardService : InputMethodService() {
             addView(key(left, w = 1.4f, fn = true) { mode = leftMode; build() })
             addView(key(icon = R.drawable.ic_emoji, w = 1.1f, fn = true) { mode = if (mode == "emoji") "abc" else "emoji"; build() })
             addView(key(w = 4.6f, extra = { f ->
-                f.addView(TextView(this).apply {
+                f.addView(TextView(this@KeyboardService).apply {
                     val sp = SpannableString("ID EN")
                     sp.setSpan(ForegroundColorSpan(Color.argb(110, Color.red(txt), Color.green(txt), Color.blue(txt))), 3, 5, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
                     text = sp; textSize = 11f; setTextColor(txt)
