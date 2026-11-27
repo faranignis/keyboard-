@@ -6,7 +6,7 @@
             <intent-filter><action android:name="android.view.InputMethod"/></intent-filter>
             <meta-data android:name="android.view.im" android:resource="@xml/method"/>
         </service>
-        <activity android:name=".SetupActivity" android:exported="true" android:theme="@android:style/Theme.NoDisplay">
+        <activity android:name=".SetupActivity" android:exported="true" android:label="Liquid Keyboard" android:theme="@android:style/Theme.Material.Light.NoActionBar">
             <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
         </activity>
     </application>
